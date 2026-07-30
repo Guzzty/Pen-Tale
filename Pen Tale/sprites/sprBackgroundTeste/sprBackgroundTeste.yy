@@ -14,8 +14,8 @@
   "frames":[
     {"$GMSpriteFrame":"v1","%Name":"4b5462b9-5177-4baf-b938-5db6b6e0c6a4","name":"4b5462b9-5177-4baf-b938-5db6b6e0c6a4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
-  "gridX":0,
-  "gridY":0,
+  "gridX":273,
+  "gridY":192,
   "height":768,
   "HTile":false,
   "layers":[
@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Sprites",
-    "path":"folders/Sprites.yy",
+    "name":"Salas",
+    "path":"folders/Sprites/Salas.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
