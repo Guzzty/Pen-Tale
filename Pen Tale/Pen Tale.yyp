@@ -19,13 +19,15 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"Pen Tale",
   "resources":[
+    {"id":{"name":"objEnemy","path":"objects/objEnemy/objEnemy.yy",},},
     {"id":{"name":"objPlayer","path":"objects/objPlayer/objPlayer.yy",},},
     {"id":{"name":"cenaInicialTeste","path":"rooms/cenaInicialTeste/cenaInicialTeste.yy",},},
     {"id":{"name":"sprBackgroundTeste","path":"sprites/sprBackgroundTeste/sprBackgroundTeste.yy",},},
+    {"id":{"name":"sprEnemy","path":"sprites/sprEnemy/sprEnemy.yy",},},
     {"id":{"name":"sprPlayerTeste","path":"sprites/sprPlayerTeste/sprPlayerTeste.yy",},},
   ],
   "resourceType":"GMProject",
