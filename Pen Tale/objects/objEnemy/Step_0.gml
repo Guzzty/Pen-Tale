@@ -2,16 +2,23 @@ if (instance_exists(objPlayer)) {
     if (distance_to_object(objPlayer) < 300) {
         move_towards_point(objPlayer.x, objPlayer.y, spd);
 		if (place_meeting(x, y, objPlayer)) {
-			show_message("O inimigo tocou no jogador!");
-			room_goto(cenaInicialTeste)
+			audio_play_sound(sndChickentree, 0, false);
+			show_message("!Game over!");
+			room_goto(cenaInicialTeste);
 			}
     } else {
-        if (point_distance(x, y, destino_x, destino_y) < 4)
-        {
-            destino_x = x + irandom_range(-80, 80);
-            destino_y = y + irandom_range(-80, 80);
+        dir_timer++;
+        if (dir_timer >= room_speed * 2) {
+            direction = choose(0, 90, 180, 270);
+            dir_timer = 0;
         }
-
-        move_towards_point(destino_x, destino_y, 0.5)
+        speed = 1;
+        if (place_meeting(x + lengthdir_x(speed, direction),
+                          y + lengthdir_y(speed, direction),
+                          objParede))
+        {
+            direction = choose(0, 90, 180, 270);
+            dir_timer = 0;
+        }
     }
 }
