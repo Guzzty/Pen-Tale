@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sound","folderPath":"folders/Sound.yy","name":"Sound","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
@@ -19,15 +20,19 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Pen Tale",
   "resources":[
     {"id":{"name":"objEnemy","path":"objects/objEnemy/objEnemy.yy",},},
+    {"id":{"name":"objParede","path":"objects/objParede/objParede.yy",},},
     {"id":{"name":"objPlayer","path":"objects/objPlayer/objPlayer.yy",},},
     {"id":{"name":"cenaInicialTeste","path":"rooms/cenaInicialTeste/cenaInicialTeste.yy",},},
+    {"id":{"name":"sndChickentree","path":"sounds/sndChickentree/sndChickentree.yy",},},
+    {"id":{"name":"sndVineboom","path":"sounds/sndVineboom/sndVineboom.yy",},},
     {"id":{"name":"sprBackgroundTeste","path":"sprites/sprBackgroundTeste/sprBackgroundTeste.yy",},},
     {"id":{"name":"sprEnemy","path":"sprites/sprEnemy/sprEnemy.yy",},},
+    {"id":{"name":"sprParede","path":"sprites/sprParede/sprParede.yy",},},
     {"id":{"name":"sprPlayerTeste","path":"sprites/sprPlayerTeste/sprPlayerTeste.yy",},},
   ],
   "resourceType":"GMProject",
